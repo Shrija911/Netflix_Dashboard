@@ -1,7 +1,10 @@
             Netflix Dashboard 
 
 # Project Overview
-Created an interactive Netflix Dashboard 
+Created an interactive Netflix Dashboard using Power BI.
+The dashboard analyzes Netflix movies and TV shows based 
+on genre, country rating and release year.
+
 
 ## Tools Used 
 - KPI Card
@@ -10,3 +13,6 @@ Created an interactive Netflix Dashboard
 - Country Analysis
 - Ratings Analysis
 - Interactive Slicers
+
+- ## Dashboard Preview
+- ![Netflix Dashboard](Netflix_dashboard.png)
